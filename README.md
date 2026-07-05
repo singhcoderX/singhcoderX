@@ -9,12 +9,13 @@ IIT Jodhpur
 SDE 2 with ~5 years of experience building scalable, enterprise-grade web applications.
 
 - Architecting performant React applications and microfrontend systems
-- Experience working on large-scale production systems at American Express
 - Strong focus on performance, accessibility, reliability, and clean architecture
 - Open-source contributor and technical content creator
 
 ## Work Experience
-
+**Google — SWE 3**
+  - Working in Google Cloud VPN team
+  
 **American Express — SDE 2**
 - Improved observability by migrating logging infrastructure and optimizing ingestion pipelines
 - Reduced logging costs by 25%
